@@ -10,8 +10,9 @@
     "rev": "a91ee66c8ad9d022343ef134eea7b3ac26a0d9d7",
     "hash": "sha256-h0lii2W3KS9mMOVCSJqMvfZEgN4Fn8x1gdW8wx/N/HM="
   },
-  "license": "AGPL-3.0-or-later",
+  "license": "GPL-3.0-or-later",
   "recipe": {
     "kind": "package.nix"
-  }
+  },
+  "promoted_to": "team"
 }
