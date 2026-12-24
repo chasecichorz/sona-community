@@ -1,13 +1,14 @@
 {
-  "catalogRev": "b91e7ece9e96a64494c63257b2940f96a263d0f4",
+  "catalogRev": "4f0c5aaa53da3151c096afe0bf2c9e9bdecf39bb",
   "format": 1,
   "programs": [
     {
       "about": "Internet radio, live radio, and more, with a twist",
       "author": "Jessica Mangan",
       "homepage": "https://github.com/blindgamer/berry-burst-radio",
-      "license": "AGPL-3.0-or-later",
+      "license": "GPL-3.0-or-later",
       "name": "berry-burst-radio",
+      "promoted_to": "team",
       "rev": "a91ee66c8ad9d022343ef134eea7b3ac26a0d9d7",
       "source": "https://github.com/blindgamer/berry-burst-radio"
     }
